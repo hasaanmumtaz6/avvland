@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🥑 AvvLand
 
-## Getting Started
+![Avocado](https://upload.wikimedia.org/wikipedia/commons/0/01/Avocado.jpg)  
 
-First, run the development server:
+**AvvLand** is a modern web project showcasing a sleek landing page with dynamic content powered by Sanity CMS. Built with the latest technologies, it is fully responsive, fast, and easy to update.
 
+---
+
+## 🚀 Tech Stack
+
+| Technology | Icon | Description |
+|------------|------|-------------|
+| **Next.js 16** | ![Next.js](https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original-wordmark.svg) | React framework for server-side rendering, fast builds, and optimized performance. |
+| **React** | ![React](https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg) | JavaScript library for building interactive UI components. |
+| **Tailwind CSS** | ![Tailwind CSS](https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain.svg) | Utility-first CSS framework for rapid UI styling. |
+| **Sanity CMS** | ![Sanity](https://raw.githubusercontent.com/devicons/devicon/master/icons/sanity/sanity-original.svg) | Headless CMS for managing content dynamically. |
+| **Node.js** | ![Node.js](https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg) | JavaScript runtime for building backend services and APIs. |
+| **TypeScript** | ![TypeScript](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg) | Typed superset of JavaScript for safer, scalable code. |
+| **Vercel** | ![Vercel](https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg) | Hosting platform optimized for Next.js deployments with continuous integration. |
+| **MongoDB** | ![MongoDB](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg) | NoSQL database (if used) for storing dynamic data. |
+
+---
+
+## ⚡ Features
+
+- Dynamic content with Sanity CMS  
+- Fast and optimized builds with Next.js 16 & Turbopack  
+- Fully responsive design using Tailwind CSS  
+- Easy updates & live deployment via Vercel  
+- TypeScript support for scalable and safe code  
+
+---
+
+## 🛠️ Setup Instructions
+
+1. Clone the repository:  
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/hasaanmumtaz6/avvland.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. .env.local
+```bash
+NEXT_PUBLIC_SANITY_PROJECT_ID=your_project_id
+NEXT_PUBLIC_SANITY_DATASET=privatekeydata
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Run locally:
+```bash
+npm run dev
+```
 
-## Learn More
+5: Folder Structure (Simplified)
+avvland/
+├─ public/fonts/        # Custom fonts
+├─ src/app/             # Next.js 16 app folder
+├─ src/components/      # React components
+├─ sanity/              # Sanity Studio setup
+└─ package.json
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+📝 License
+This project is open-source and free to use.
