@@ -1,4 +1,3 @@
-// "use client";
 import { client } from "@/sanity/lib/client";
 import Image from "next/image";
 
@@ -23,7 +22,7 @@ const HeroBanner = async () => {
           }}
         >
           <div className="banner-heading-bg-box"></div>
-          <h1 className="heroBanner_heading font-ofbold">
+          <h1 className="heroBanner_heading">
             {heroBanner.heading}
           </h1>
 

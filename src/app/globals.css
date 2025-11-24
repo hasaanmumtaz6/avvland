@@ -1,21 +1,28 @@
 @import "tailwindcss";
 
-@layer base {
-  .font-ofbold {
-    font-family: var(--font-ofellia-bold);
-  }
-
-  .font-ofmedium {
-    font-family: var(--font-ofellia-medium);
-  }
-
-  .font-oflight {
-    font-family: var(--font-ofellia-light);
-  }
-
-  .font-ofextrabold {
-    font-family: var(--font-ofellia-extrabold);
-  }
+@font-face {
+  font-family: "OfeliaBold";
+  src: url("/fonts/OfeliaBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "OfeliaMedium";
+  src: url("/fonts/OfeliaMedium.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "OfeliaLight";
+  src: url("/fonts/OfeliaLight.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: "OfeliaThin";
+  src: url("/fonts/OfeliaThin.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
 }
 
 :root {
@@ -33,7 +40,9 @@
 body {
   @apply bg-(--c-5) text-(--c-1) overflow-x-hidden overflow-y-scroll;
 }
-
+h1 {
+  font-family: "OfeliaBold", sans-serif;
+}
 /* dynamic body text writer */
 .prose a {
   @apply text-blue-600 underline;
@@ -54,14 +63,16 @@ body {
 }
 .heroBanner_heading {
   @apply text-(--c-1) text-[8.325rem] leading-25.75 text-nowrap w-full absolute z-50 -top-20 left-7;
+  font-family: "OfeliaBold", sans-serif;
 }
 .desc-box-home-banner-box {
   @apply text-left text-[1.5625rem] p-2 bg-(--c-w) rounded-4xl text-(--c-1) w-[35%];
 }
 .desc-box-home-banner-txt {
   @apply p-4 w-full text-wrap rounded-[1.625rem] border-2 border-(--c-6);
+  font-family: "OfeliaThin", sans-serif;
 }
-.herro-overlay-image{
+.herro-overlay-image {
   @apply absolute right-36 -bottom-20 hidden md:block;
 }
 /* layout_home-page */
