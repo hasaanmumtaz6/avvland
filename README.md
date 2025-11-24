@@ -61,4 +61,8 @@ avvland/
 └─ package.json
 
 📝 License
+<<<<<<< HEAD
 This project is open-source and free to use.
+=======
+This project is open-source and free to use.
+>>>>>>> 2576ffbce6b1ff2cf7f85e748fe99481e9df3621
