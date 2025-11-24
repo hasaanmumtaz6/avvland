@@ -70,7 +70,8 @@ h1 {
 }
 .desc-box-home-banner-txt {
   @apply p-4 w-full text-wrap rounded-[1.625rem] border-2 border-(--c-6);
-  font-family: "OfeliaThin", sans-serif;
+  font-family: "OfeliaLight", sans-serif;
+  text-shadow: 1px 1px 2px var(--c-6);
 }
 .herro-overlay-image {
   @apply absolute right-36 -bottom-20 hidden md:block;
