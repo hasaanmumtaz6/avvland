@@ -1,26 +1,67 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@layer base {
+  .font-ofbold {
+    font-family: var(--font-ofellia-bold);
+  }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  .font-ofmedium {
+    font-family: var(--font-ofellia-medium);
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  .font-oflight {
+    font-family: var(--font-ofellia-light);
+  }
+
+  .font-ofextrabold {
+    font-family: var(--font-ofellia-extrabold);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+:root {
+  --c-1: #233b1c;
+  --c-2: #9ac14f;
+  --c-3: #d6db89;
+  --c-4: #6d8f05;
+  --c-5: #f0faed;
+  --c-6: #dcd680;
+  --c-w: #ffffff;
+  --c-b: #000000;
+  --c-wb: #ffffff99;
 }
+
+body {
+  @apply bg-(--c-5) text-(--c-1) overflow-x-hidden overflow-y-scroll;
+}
+
+/* dynamic body text writer */
+.prose a {
+  @apply text-blue-600 underline;
+}
+/* dynamic body text writer */
+
+/* layout_home-page */
+.hero-banner-container {
+  @apply w-full h-auto flex items-center justify-center px-18 mt-62 mb-20;
+}
+.hero-banner-box {
+  @apply w-full h-175.25 rounded-4xl px-6 py-21.5 flex items-start justify-start bg-cover bg-center relative;
+}
+.banner-heading-bg-box {
+  @apply h-20.25 w-[calc(100%-3rem)] bg-(--c-wb) absolute -top-8 left-6 z-40;
+  backdrop-filter: blur(7.300000190734863px);
+  -webkit-backdrop-filter: blur(7.300000190734863px);
+}
+.heroBanner_heading {
+  @apply text-(--c-1) text-[8.325rem] leading-25.75 text-nowrap w-full absolute z-50 -top-20 left-7;
+}
+.desc-box-home-banner-box {
+  @apply text-left text-[1.5625rem] p-2 bg-(--c-w) rounded-4xl text-(--c-1) w-[35%];
+}
+.desc-box-home-banner-txt {
+  @apply p-4 w-full text-wrap rounded-[1.625rem] border-2 border-(--c-6);
+}
+.herro-overlay-image{
+  @apply absolute right-36 -bottom-20 hidden md:block;
+}
+/* layout_home-page */
