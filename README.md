@@ -1,6 +1,6 @@
 # 🥑 AvvLand
 
-![Avocado](https://upload.wikimedia.org/wikipedia/commons/0/01/Avocado.jpg)  
+🥑  
 
 **AvvLand** is a modern web project showcasing a sleek landing page with dynamic content powered by Sanity CMS. Built with the latest technologies, it is fully responsive, fast, and easy to update.
 
